@@ -98,6 +98,8 @@ All methods are scored the same way, against the true ModelNet mesh:
 | **4.2** | Add features from a pretrained Gaussian network (Gaussian-MAE) | Done: **no gain** over the fine-tuned control (IoU 0.515 vs 0.517, p = 0.91) |
 | **4.3** | **Gaussian-aware loss / refinement** | **Selected** |
 
+Code, data links and results so far for 4.3 (and the task 7 extensions) are described in [README_task4_3.md](README_task4_3.md).
+
 **What we look for:** a method that beats the **fine-tuned control**, not just pretrained SuperFlex. Fine-tuning alone already raises IoU from 0.41 to 0.52.
 
 **Why 4.3:** task 3's clearest signals were orientation (normals) and opacity (trust). Both fit naturally into the loss:
