@@ -76,7 +76,7 @@ tables, and the HF hub rate-limits at 5000 file resolves per 5 minutes, so don't
 ## Running
 
 ```
-python scripts/selfcheck.py                 # quick sanity test, no data needed
+python scripts/selfcheck.py                 # quick sanity test
 python scripts/run_objects.py --subset core_test --names ff_centres_fps gs_refine
 python scripts/run_scenes.py  --subset scene_replica_gt --methods pc_baseline gs_refine
 python scripts/make_report.py               # tables -> outputs/report/tables.md
