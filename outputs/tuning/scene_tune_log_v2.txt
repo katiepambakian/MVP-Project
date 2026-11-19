@@ -1,0 +1,7 @@
+point-cloud pipeline: centres partition + superflex CD 6.31 acc 4.12 comp 8.50 F@5 0.644 | obj CD 4.78 | plane CD 3.36 | bandIoU 0.389 viol 0.032 | #p 646 | 1s
+point-cloud pipeline: centres partition + unsup_robust CD 6.44 acc 6.51 comp 6.37 F@5 0.653 | obj CD 6.14 | plane CD 3.90 | bandIoU 0.387 viol 0.291 | #p 290 | 1s
+GS partition + superflex on centres          CD 5.59 acc 2.97 comp 8.21 F@5 0.679 | obj CD 4.81 | plane CD 2.79 | bandIoU 0.444 viol 0.063 | #p 561 | 1s
+GS partition + superflex on footprint samples CD 3.97 acc 2.47 comp 5.46 F@5 0.767 | obj CD 3.45 | plane CD 2.26 | bandIoU 0.412 viol 0.240 | #p 546 | 1s
+GS partition + unsup_robust on centres       CD 5.89 acc 5.20 comp 6.58 F@5 0.654 | obj CD 6.03 | plane CD 3.28 | bandIoU 0.378 viol 0.397 | #p 246 | 1s
+GS partition + unsup_robust on footprint samples CD 5.18 acc 4.62 comp 5.74 F@5 0.678 | obj CD 5.73 | plane CD 2.90 | bandIoU 0.302 viol 0.616 | #p 233 | 1s
+superflex footprint + refine[free] w_free=5.0 inside_slope=1.0 CD 15.37 acc 14.95 comp 15.79 F@5 0.249 | obj CD 14.80 | plane CD 11.08 | bandIoU 0.214 viol 0.002 | #p 509 | 91s

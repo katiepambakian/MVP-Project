@@ -1,0 +1,16 @@
+# versions I ran with (torch 2.15 + cu134 on a 5090); nothing here is pinned hard
+torch
+gsplat
+numpy
+scipy
+scikit-learn
+omegaconf
+plyfile
+trimesh
+open3d
+matplotlib
+pandas
+huggingface_hub
+remotezip
+requests
+tqdm

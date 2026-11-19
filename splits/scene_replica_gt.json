@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "gt_source": "https://cvg-data.inf.ethz.ch/nice-slam/data/Replica.zip"
+ },
+ "scenes": [
+  {
+   "source": "replica",
+   "scene": "office_0",
+   "repo": "GaussianWorld/replica_mcmc_3dgs",
+   "area": 50.3266684286686,
+   "volume": 191.38628564308482,
+   "n_frames": 2000,
+   "init_points": 589517,
+   "cam_area": 4.15198878412742,
+   "psnr": 45.024784088134766,
+   "depth_l1": 0.002076801611110568,
+   "num_gs": 1500000.0,
+   "eligible": true,
+   "ply": "office_0/ply/point_cloud_30000.ply",
+   "gt_mesh": "Replica/office0_mesh.ply"
+  },
+  {
+   "source": "replica",
+   "scene": "office_3",
+   "repo": "GaussianWorld/replica_mcmc_3dgs",
+   "area": 97.57108698456031,
+   "volume": 422.8369684760722,
+   "n_frames": 2000,
+   "init_points": 1187140,
+   "cam_area": 14.249129733203063,
+   "psnr": 38.31949996948242,
+   "depth_l1": 0.0030847755260765553,
+   "num_gs": 1500000.0,
+   "eligible": true,
+   "ply": "office_3/ply/point_cloud_30000.ply",
+   "gt_mesh": "Replica/office3_mesh.ply"
+  },
+  {
+   "source": "replica",
+   "scene": "room_0",
+   "repo": "GaussianWorld/replica_mcmc_3dgs",
+   "area": 75.3204183751691,
+   "volume": 248.5362958990838,
+   "n_frames": 2000,
+   "init_points": 954492,
+   "cam_area": 6.885696883920672,
+   "psnr": 38.516387939453125,
+   "depth_l1": 0.0025047289673238993,
+   "num_gs": 1500000.0,
+   "eligible": true,
+   "ply": "room_0/ply/point_cloud_30000.ply",
+   "gt_mesh": "Replica/room0_mesh.ply"
+  },
+  {
+   "source": "replica",
+   "scene": "room_2",
+   "repo": "GaussianWorld/replica_mcmc_3dgs",
+   "area": 35.57925183756415,
+   "volume": 151.74482812411154,
+   "n_frames": 2000,
+   "init_points": 722496,
+   "cam_area": 6.11983927649809,
+   "psnr": 41.56998825073242,
+   "depth_l1": 0.0021278520580381155,
+   "num_gs": 1500000.0,
+   "eligible": true,
+   "ply": "room_2/ply/point_cloud_30000.ply",
+   "gt_mesh": "Replica/room2_mesh.ply"
+  }
+ ]
+}

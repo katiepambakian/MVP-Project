@@ -1,0 +1,39 @@
+{
+ "name": "ff_reference",
+ "ckpt": "superflex",
+ "normalize": false,
+ "input": {
+  "kind": "reference",
+  "centre_mode": "fps",
+  "opacity_min": 0.0,
+  "alpha_th": 0.3,
+  "n_raw": 65536,
+  "weight": "area"
+ },
+ "refine": null,
+ "occ": {
+  "kind": "carve",
+  "method": "transmittance",
+  "n_views": 96,
+  "elev": [
+   -15.0,
+   90.0
+  ],
+  "res": 256,
+  "margin": 0.008,
+  "tau": 0.5,
+  "n_slices": 256,
+  "margin_px": 3.0,
+  "min_free_views": 2,
+  "padding": 0.1,
+  "point_radius_factor": 4.0
+ },
+ "surf": "input",
+ "surf_weight": "uniform",
+ "normal_conf": "planarity",
+ "attrs": {
+  "covariance": true,
+  "opacity": true
+ },
+ "seed": 0
+}

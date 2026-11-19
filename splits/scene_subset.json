@@ -1,0 +1,445 @@
+{
+ "meta": {
+  "n": 20,
+  "quota": {
+   "scannet": 6,
+   "arkitscenes": 5,
+   "scannetpp_v2": 4,
+   "3rscan": 2,
+   "hypersim": 2,
+   "replica": 1
+  },
+  "population": {
+   "scannet": 1613,
+   "arkitscenes": 1290,
+   "scannetpp_v2": 906,
+   "3rscan": 632,
+   "hypersim": 455,
+   "replica": 18
+  },
+  "comparison": {
+   "area": {
+    "population_quartiles": [
+     21.4,
+     31.87,
+     47.84,
+     75.15,
+     132.08
+    ],
+    "subset_quartiles": [
+     25.1,
+     33.73,
+     49.57,
+     80.83,
+     94.35
+    ],
+    "ks_statistic": 0.0989010989010989,
+    "ks_pvalue": 0.9789157352732156
+   },
+   "volume": {
+    "population_quartiles": [
+     69.4,
+     109.37,
+     182.85,
+     302.3,
+     588.85
+    ],
+    "subset_quartiles": [
+     90.72,
+     117.48,
+     182.45,
+     221.88,
+     449.69
+    ],
+    "ks_statistic": 0.16045991045991048,
+    "ks_pvalue": 0.6272374442628829
+   },
+   "n_frames": {
+    "population_quartiles": [
+     131.0,
+     219.25,
+     342.0,
+     503.0,
+     1041.7
+    ],
+    "subset_quartiles": [
+     154.9,
+     262.0,
+     354.0,
+     708.25,
+     940.5
+    ],
+    "ks_statistic": 0.12946682946682941,
+    "ks_pvalue": 0.8503546223526613
+   },
+   "init_points": {
+    "population_quartiles": [
+     26123.0,
+     48485.25,
+     338258.5,
+     956129.0,
+     1646663.8
+    ],
+    "subset_quartiles": [
+     35199.7,
+     49594.0,
+     464743.5,
+     1120627.5,
+     1384268.2
+    ],
+    "ks_statistic": 0.12910052910052905,
+    "ks_pvalue": 0.8525862905895274
+   },
+   "cam_area": {
+    "population_quartiles": [
+     1.22,
+     2.89,
+     7.29,
+     15.85,
+     41.08
+    ],
+    "subset_quartiles": [
+     2.5,
+     4.34,
+     8.42,
+     16.44,
+     39.65
+    ],
+    "ks_statistic": 0.1493487993487993,
+    "ks_pvalue": 0.7113848947581778
+   },
+   "source_share": {
+    "scannet": {
+     "population": 0.32824582824582826,
+     "subset": 0.3
+    },
+    "arkitscenes": {
+     "population": 0.2625152625152625,
+     "subset": 0.25
+    },
+    "scannetpp_v2": {
+     "population": 0.18437118437118438,
+     "subset": 0.2
+    },
+    "3rscan": {
+     "population": 0.12861212861212862,
+     "subset": 0.1
+    },
+    "hypersim": {
+     "population": 0.09259259259259259,
+     "subset": 0.1
+    },
+    "replica": {
+     "population": 0.003663003663003663,
+     "subset": 0.05
+    }
+   }
+  },
+  "excluded": [
+   "matterport3d (12.7M Gaussians / 2.8 GB per scene)",
+   "scannetpp_v1 (same scenes as v2)"
+  ]
+ },
+ "scenes": [
+  {
+   "source": "scannet",
+   "scene": "scene0261_00",
+   "repo": "GaussianWorld/scannet_mcmc_3dgs",
+   "area": 22.62493926034203,
+   "volume": 80.93343672536422,
+   "n_frames": 932,
+   "init_points": 45977,
+   "cam_area": 3.633450646645855,
+   "psnr": 30.66983413696289,
+   "depth_l1": 0.010010427795350552,
+   "num_gs": 1000000.0,
+   "eligible": true,
+   "ply": "scene0261_00/ckpts/point_cloud_30000.ply"
+  },
+  {
+   "source": "scannet",
+   "scene": "scene0298_00",
+   "repo": "GaussianWorld/scannet_mcmc_3dgs",
+   "area": 34.14159978848743,
+   "volume": 125.67874820325383,
+   "n_frames": 373,
+   "init_points": 24433,
+   "cam_area": 1.3640926821384483,
+   "psnr": 30.677955627441406,
+   "depth_l1": 0.009207529947161674,
+   "num_gs": 1000000.0,
+   "eligible": true,
+   "ply": "scene0298_00/ckpts/point_cloud_30000.ply"
+  },
+  {
+   "source": "scannet",
+   "scene": "scene0280_01",
+   "repo": "GaussianWorld/scannet_mcmc_3dgs",
+   "area": 41.95006840816299,
+   "volume": 180.48113721872377,
+   "n_frames": 362,
+   "init_points": 64998,
+   "cam_area": 4.411273630486448,
+   "psnr": 27.627613067626953,
+   "depth_l1": 0.02124297060072422,
+   "num_gs": 1000000.0,
+   "eligible": true,
+   "ply": "scene0280_01/ckpts/point_cloud_30000.ply"
+  },
+  {
+   "source": "scannet",
+   "scene": "scene0714_00",
+   "repo": "GaussianWorld/scannet_mcmc_3dgs",
+   "area": 51.843536591130565,
+   "volume": 105.0303661588131,
+   "n_frames": 346,
+   "init_points": 36396,
+   "cam_area": 7.119479987941872,
+   "psnr": 30.16745948791504,
+   "depth_l1": 0.011672372929751873,
+   "num_gs": 1000000.0,
+   "eligible": true,
+   "ply": "scene0714_00/ckpts/point_cloud_30000.ply"
+  },
+  {
+   "source": "scannet",
+   "scene": "scene0794_00",
+   "repo": "GaussianWorld/scannet_mcmc_3dgs",
+   "area": 58.73760437689649,
+   "volume": 184.42599859288828,
+   "n_frames": 335,
+   "init_points": 18278,
+   "cam_area": 5.079906316028428,
+   "psnr": 26.069583892822266,
+   "depth_l1": 0.016342703253030777,
+   "num_gs": 1000000.0,
+   "eligible": true,
+   "ply": "scene0794_00/ckpts/point_cloud_30000.ply"
+  },
+  {
+   "source": "scannet",
+   "scene": "scene0004_00",
+   "repo": "GaussianWorld/scannet_mcmc_3dgs",
+   "area": 92.93012953330673,
+   "volume": 212.11425781750904,
+   "n_frames": 310,
+   "init_points": 50496,
+   "cam_area": 20.471548340074378,
+   "psnr": 27.594417572021484,
+   "depth_l1": 0.028176113963127136,
+   "num_gs": 1000000.0,
+   "eligible": true,
+   "ply": "scene0004_00/ckpts/point_cloud_30000.ply"
+  },
+  {
+   "source": "arkitscenes",
+   "scene": "47333778",
+   "repo": "GaussianWorld/arkitscenes_mcmc_3dgs",
+   "area": 26.691659837961794,
+   "volume": 90.99275240680414,
+   "n_frames": 691,
+   "init_points": 725601,
+   "cam_area": 11.01400180059592,
+   "psnr": 30.344953536987305,
+   "depth_l1": 0.005517255049198866,
+   "num_gs": 1200000.0,
+   "eligible": true,
+   "ply": "47333778/ply/point_cloud_30000.ply"
+  },
+  {
+   "source": "arkitscenes",
+   "scene": "47332320",
+   "repo": "GaussianWorld/arkitscenes_mcmc_3dgs",
+   "area": 36.01219936126796,
+   "volume": 104.88049152955568,
+   "n_frames": 282,
+   "init_points": 418039,
+   "cam_area": 2.5858578947393718,
+   "psnr": 30.593849182128906,
+   "depth_l1": 0.004070797469466925,
+   "num_gs": 1200000.0,
+   "eligible": true,
+   "ply": "47332320/ply/point_cloud_30000.ply"
+  },
+  {
+   "source": "arkitscenes",
+   "scene": "42444891",
+   "repo": "GaussianWorld/arkitscenes_mcmc_3dgs",
+   "area": 49.50620744372145,
+   "volume": 197.63026061427271,
+   "n_frames": 312,
+   "init_points": 1248117,
+   "cam_area": 15.093999165895232,
+   "psnr": 32.48163986206055,
+   "depth_l1": 0.016388535499572754,
+   "num_gs": 1200000.0,
+   "eligible": true,
+   "ply": "42444891/ply/point_cloud_30000.ply"
+  },
+  {
+   "source": "arkitscenes",
+   "scene": "42923226",
+   "repo": "GaussianWorld/arkitscenes_mcmc_3dgs",
+   "area": 67.5356898753563,
+   "volume": 203.33024409207073,
+   "n_frames": 163,
+   "init_points": 616600,
+   "cam_area": 6.6507878257910145,
+   "psnr": 33.48938751220703,
+   "depth_l1": 0.004003385081887245,
+   "num_gs": 1200000.0,
+   "eligible": true,
+   "ply": "42923226/ply/point_cloud_30000.ply"
+  },
+  {
+   "source": "arkitscenes",
+   "scene": "47429854",
+   "repo": "GaussianWorld/arkitscenes_mcmc_3dgs",
+   "area": 77.788965435303,
+   "volume": 243.86841053440517,
+   "n_frames": 385,
+   "init_points": 400349,
+   "cam_area": 1.6985262442688451,
+   "psnr": 33.73368835449219,
+   "depth_l1": 0.0036845023278146982,
+   "num_gs": 1200000.0,
+   "eligible": true,
+   "ply": "47429854/ply/point_cloud_30000.ply"
+  },
+  {
+   "source": "scannetpp_v2",
+   "scene": "67d702f2e8",
+   "repo": "GaussianWorld/scannetpp_v2_mcmc_3dgs",
+   "area": 21.250991365945605,
+   "volume": 88.31176746626637,
+   "n_frames": 161,
+   "init_points": 1342798,
+   "cam_area": 6.745332312001426,
+   "psnr": 39.130496978759766,
+   "depth_l1": 0.0016983948880806565,
+   "num_gs": 1500000.0,
+   "eligible": true,
+   "ply": "67d702f2e8/ckpts/point_cloud_30000.ply"
+  },
+  {
+   "source": "scannetpp_v2",
+   "scene": "e3ad7115db",
+   "repo": "GaussianWorld/scannetpp_v2_mcmc_3dgs",
+   "area": 32.4835782572218,
+   "volume": 148.17010201153664,
+   "n_frames": 773,
+   "init_points": 785819,
+   "cam_area": 4.139475466423646,
+   "psnr": 35.7315788269043,
+   "depth_l1": 0.0017826054245233536,
+   "num_gs": 1500000.0,
+   "eligible": true,
+   "ply": "e3ad7115db/ckpts/point_cloud_30000.ply"
+  },
+  {
+   "source": "scannetpp_v2",
+   "scene": "2e74812d00",
+   "repo": "GaussianWorld/scannetpp_v2_mcmc_3dgs",
+   "area": 46.38830732172199,
+   "volume": 214.5495280465836,
+   "n_frames": 760,
+   "init_points": 2205666,
+   "cam_area": 23.303823828571527,
+   "psnr": 30.21933364868164,
+   "depth_l1": 0.004509862046688795,
+   "num_gs": 1500000.0,
+   "eligible": true,
+   "ply": "2e74812d00/ckpts/point_cloud_30000.ply"
+  },
+  {
+   "source": "scannetpp_v2",
+   "scene": "0e900bcc5c",
+   "repo": "GaussianWorld/scannetpp_v2_mcmc_3dgs",
+   "area": 89.95138412872187,
+   "volume": 640.89443855922,
+   "n_frames": 1017,
+   "init_points": 1078131,
+   "cam_area": 13.485974147642224,
+   "psnr": 32.42103958129883,
+   "depth_l1": 0.0029249319341033697,
+   "num_gs": 1500000.0,
+   "eligible": true,
+   "ply": "0e900bcc5c/ckpts/point_cloud_30000.ply"
+  },
+  {
+   "source": "3rscan",
+   "scene": "531cff02-0021-28f6-8deb-a71f6c628346",
+   "repo": "GaussianWorld/3rscan_mcmc_3dgs",
+   "area": 25.3710074289,
+   "volume": 121.62886332422089,
+   "n_frames": 452,
+   "init_points": 76833,
+   "cam_area": 9.714316136455,
+   "psnr": NaN,
+   "depth_l1": NaN,
+   "num_gs": NaN,
+   "eligible": true,
+   "ply": "531cff02-0021-28f6-8deb-a71f6c628346/ckpts/point_cloud_30000.ply"
+  },
+  {
+   "source": "3rscan",
+   "scene": "75c259b9-9ca2-2844-9473-43d990560f90",
+   "repo": "GaussianWorld/3rscan_mcmc_3dgs",
+   "area": 49.641077772,
+   "volume": 144.95194709424,
+   "n_frames": 202,
+   "init_points": 46888,
+   "cam_area": 13.266900225117,
+   "psnr": NaN,
+   "depth_l1": NaN,
+   "num_gs": NaN,
+   "eligible": true,
+   "ply": "75c259b9-9ca2-2844-9473-43d990560f90/ckpts/point_cloud_30000.ply"
+  },
+  {
+   "source": "hypersim",
+   "scene": "ai_006_008",
+   "repo": "GaussianWorld/hypersim_mcmc_3dgs",
+   "area": 107.09838336303713,
+   "volume": 428.44708435973166,
+   "n_frames": 100,
+   "init_points": 1252790,
+   "cam_area": 45.32078444193229,
+   "psnr": 32.25566864013672,
+   "depth_l1": 0.0019227543380111456,
+   "num_gs": 2999994.0,
+   "eligible": true,
+   "ply": "ai_006_008/ply/point_cloud_30000.ply"
+  },
+  {
+   "source": "hypersim",
+   "scene": "ai_030_009",
+   "repo": "GaussianWorld/hypersim_mcmc_3dgs",
+   "area": 915.0863272415172,
+   "volume": 6661.828217963834,
+   "n_frames": 100,
+   "init_points": 511448,
+   "cam_area": 39.02069322478006,
+   "psnr": 33.88823318481445,
+   "depth_l1": 0.0013114307075738907,
+   "num_gs": 1790000.0,
+   "eligible": true,
+   "ply": "ai_030_009/ply/point_cloud_30000.ply"
+  },
+  {
+   "source": "replica",
+   "scene": "frl_apartment_0",
+   "repo": "GaussianWorld/replica_mcmc_3dgs",
+   "area": 91.70725664703656,
+   "volume": 282.5296661726551,
+   "n_frames": 4000,
+   "init_points": 1757500,
+   "cam_area": 47.59500000000001,
+   "psnr": 36.98158645629883,
+   "depth_l1": 0.003986603580415249,
+   "num_gs": 1499999.0,
+   "eligible": true,
+   "ply": "frl_apartment_0/ply/point_cloud_30000.ply"
+  }
+ ]
+}

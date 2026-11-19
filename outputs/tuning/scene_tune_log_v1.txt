@@ -1,0 +1,6 @@
+superflex feed-forward on centres            CD 4.72 acc 2.18 comp 7.26 F@5 0.705 | obj CD 4.42 | plane CD 2.50 | bandIoU 0.439 viol 0.041 | #p 1031 | 2s
+superflex feed-forward on footprint samples  CD 4.77 acc 4.73 comp 4.82 F@5 0.722 | obj CD 4.96 | plane CD 2.93 | bandIoU 0.437 viol 0.282 | #p 1145 | 2s
+unsup_robust feed-forward on centres         CD 5.23 acc 5.39 comp 5.07 F@5 0.676 | obj CD 5.66 | plane CD 3.37 | bandIoU 0.370 viol 0.428 | #p 447 | 1s
+unsup_robust feed-forward on footprint samples CD 7.15 acc 9.92 comp 4.39 F@5 0.620 | obj CD 8.62 | plane CD 4.47 | bandIoU 0.310 viol 0.651 | #p 454 | 2s
+superflex centres + refine shell=(0.0,0.05) w_unknown=1.0 inside_slope=1.0 CD 9.25 acc 9.95 comp 8.55 F@5 0.506 | obj CD 10.61 | plane CD 5.21 | bandIoU 0.532 viol 0.034 | #p 814 | 204s
+superflex footprint + refine shell=(0.0,0.05) w_unknown=1.0 inside_slope=1.0 CD 8.92 acc 10.50 comp 7.34 F@5 0.515 | obj CD 9.04 | plane CD 6.48 | bandIoU 0.582 viol 0.049 | #p 816 | 154s

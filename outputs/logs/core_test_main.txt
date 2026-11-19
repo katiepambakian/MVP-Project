@@ -1,0 +1,9 @@
+[data] loaded 100/300 objects (14s)
+[data] loaded 200/300 objects (25s)
+[data] loaded 300/300 objects (40s)
+[core_test] 300 objects loaded in 40s; 5 variants
+ff_centres_fps                         | IoU 0.597 CD 1.710 F 0.373 | raw IoU 0.588 CD 1.849 | #prim 5.04 | mIoU maj 0.675 hun 0.552 BF1 0.381 | 0.63s 2.2GB | wall 262s
+gs_refine                              | IoU 0.699 CD 1.504 F 0.462 | raw IoU 0.715 CD 1.553 | #prim 5.03 | mIoU maj 0.698 hun 0.569 BF1 0.410 | 2.17s 8.5GB | wall 728s
+pc_refine_surface_twosided             | IoU 0.355 CD 3.385 F 0.242 | raw IoU 0.356 CD 3.476 | #prim 5.04 | mIoU maj 0.586 hun 0.486 BF1 0.256 | 2.25s 8.4GB | wall 751s
+oracle_occ                             | IoU 0.834 CD 1.319 F 0.545 | raw IoU 0.762 CD 1.410 | #prim 5.03 | mIoU maj 0.691 hun 0.563 BF1 0.399 | 1.92s 8.4GB | wall 638s
+oracle_full                            | IoU 0.844 CD 1.246 F 0.554 | raw IoU 0.778 CD 1.300 | #prim 4.79 | mIoU maj 0.701 hun 0.568 BF1 0.397 | 1.35s 8.4GB | wall 472s

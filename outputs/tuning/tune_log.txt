@@ -1,0 +1,9 @@
+[core_val] 48 objects loaded in 6s; 20 variants
+tune_margin_0.0                        | IoU 0.659 CD 1.367 F 0.489 | raw IoU 0.638 CD 1.493 | #prim 5.27 | 3.71s 8.5GB | wall 190s
+tune_margin_0.004                      | IoU 0.675 CD 1.341 F 0.502 | raw IoU 0.672 CD 1.421 | #prim 5.27 | 2.40s 8.4GB | wall 128s
+tune_margin_0.008                      | IoU 0.679 CD 1.330 F 0.505 | raw IoU 0.689 CD 1.384 | #prim 5.27 | 2.91s 8.4GB | wall 150s
+tune_margin_0.012                      | IoU 0.682 CD 1.338 F 0.502 | raw IoU 0.703 CD 1.370 | #prim 5.27 | 2.45s 8.4GB | wall 130s
+tune_margin_0.016                      | IoU 0.682 CD 1.351 F 0.500 | raw IoU 0.710 CD 1.367 | #prim 5.27 | 1.66s 8.4GB | wall 92s
+tune_wsdf_0.5                          | IoU 0.683 CD 1.359 F 0.501 | raw IoU 0.697 CD 1.408 | #prim 5.27 | 2.76s 8.4GB | wall 145s
+tune_wsdf_2.0                          | IoU 0.687 CD 1.348 F 0.503 | raw IoU 0.713 CD 1.363 | #prim 5.27 | 3.12s 8.4GB | wall 162s
+tune_inside_0.1                        | IoU 0.680 CD 1.343 F 0.503 | raw IoU 0.698 CD 1.380 | #prim 5.27 | 3.20s 8.4GB | wall 166s

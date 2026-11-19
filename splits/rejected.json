@@ -1,0 +1,98 @@
+[
+ {
+  "cat": "04379243",
+  "obj": "ca2070bf7d1aa372cb922bcc33df0268",
+  "name": "table",
+  "reason": "implausible dilation -0.0004"
+ },
+ {
+  "cat": "04379243",
+  "obj": "fbd83a2ac7a5dc52e915f7ff1872d16a",
+  "name": "table",
+  "reason": "part annotation residual 0.0360"
+ },
+ {
+  "cat": "04379243",
+  "obj": "d4491f4fc4d37391f8333d818f5f80e1",
+  "name": "table",
+  "reason": "implausible dilation -0.0004"
+ },
+ {
+  "cat": "03001627",
+  "obj": "ef5eb51bbb7141c119fb4103277a6b93",
+  "name": "chair",
+  "reason": "reference residual 0.0095"
+ },
+ {
+  "cat": "02691156",
+  "obj": "bfd02b9a1ad7ce73fe2d13a096d8b561",
+  "name": "airplane",
+  "reason": "implausible dilation -0.0060"
+ },
+ {
+  "cat": "03636649",
+  "obj": "f29a94f969dd55ffc35131da26f8061a",
+  "name": "lamp",
+  "reason": "part annotation residual 0.0545"
+ },
+ {
+  "cat": "03636649",
+  "obj": "d7760d5f9e1e6a622cd2160e449d45ae",
+  "name": "lamp",
+  "reason": "implausible dilation -0.0221"
+ },
+ {
+  "cat": "03691459",
+  "obj": "d05deb21bcfffb07fac7130d270bddce",
+  "name": "loudspeaker",
+  "reason": "reference residual 0.0082"
+ },
+ {
+  "cat": "03691459",
+  "obj": "cc9edcabf65e42d3febdb1f263373824",
+  "name": "loudspeaker",
+  "reason": "reference residual 0.0104"
+ },
+ {
+  "cat": "03691459",
+  "obj": "f4b733690a0fae8ff357e7c4167f3100",
+  "name": "loudspeaker",
+  "reason": "reference residual 0.0085"
+ },
+ {
+  "cat": "03691459",
+  "obj": "d3e279ab7bb0dcbb85d9d97241397921",
+  "name": "loudspeaker",
+  "reason": "reference residual 0.0094"
+ },
+ {
+  "cat": "03691459",
+  "obj": "d76360da1411848ace1db673cf70420f",
+  "name": "loudspeaker",
+  "reason": "reference residual 0.0092"
+ },
+ {
+  "cat": "02933112",
+  "obj": "a58e77d8a9b37e0280b9485fe431cb14",
+  "name": "cabinet",
+  "reason": "reference residual 0.0083"
+ },
+ {
+  "cat": "02933112",
+  "obj": "dfa0bf0f2b48ea33e3a031805ace4a99",
+  "name": "cabinet",
+  "reason": "reference residual 0.0100"
+ },
+ {
+  "cat": "02933112",
+  "obj": "b50c25e6b5447714e90f8ac2c1271ce3",
+  "name": "cabinet",
+  "reason": "reference residual 0.0092"
+ },
+ {
+  "cat": "03211117",
+  "obj": "fe314324a1e7e5c967a964feaf6ebeb",
+  "name": "display",
+  "reason": "reference residual 0.0085"
+ }
+]

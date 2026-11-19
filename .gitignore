@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# downloaded, see README
+dataset/
+checkpoints/
+third_party/
+
+# big / regenerable
+outputs/cache/
+outputs/**/*.npz

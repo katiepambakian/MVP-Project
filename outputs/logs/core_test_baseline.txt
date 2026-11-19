@@ -1,0 +1,6 @@
+[data] loaded 100/300 objects (15s)
+[data] loaded 200/300 objects (29s)
+[data] loaded 300/300 objects (44s)
+[core_test] 300 objects loaded in 44s; 6 variants
+ff_centres_fps                         | IoU 0.597 CD 1.710 F 0.373 | raw IoU 0.588 CD 1.848 | #prim 5.04 | mIoU maj 0.675 hun 0.552 BF1 0.381 | 1.70s 2.2GB | wall 613s
+ff_centres_random                      | IoU 0.451 CD 2.128 F 0.329 | raw IoU 0.434 CD 2.303 | #prim 7.22 | mIoU maj 0.671 hun 0.516 BF1 0.359 | 0.00s 2.2GB | wall 125s

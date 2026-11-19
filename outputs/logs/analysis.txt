@@ -1,0 +1,158 @@
+[analysis] 120 objects from core_test
+{
+ "n_objects": 120,
+ "n_part_objects": 157,
+ "n_gauss": 24815.258333333335,
+ "frac_opaque": 0.2975078051569732,
+ "frac_low_opacity": 0.22330586885476092,
+ "opacity_median": 0.29021992192914087,
+ "dist_all_median": 0.01090968822113885,
+ "dist_opaque_median": 0.006936949998403952,
+ "dist_low_median": 0.024778226531474948,
+ "signed_opaque_median": -0.006232775419872875,
+ "s1_median": 0.01264345875242725,
+ "s2_median": 0.007142593773702781,
+ "s3_median": 0.004197201064137819,
+ "planarity_median": 0.3584398788710435,
+ "linearity_median": 0.2650803128878276,
+ "spearman_opacity_dist": -0.41053341471340576,
+ "normal_err_cov_median": 28.69554311434428,
+ "normal_err_pca_median": 40.007999602953596,
+ "normal_err_cov_flat": 28.690276638666788,
+ "normal_err_pca_flat": 36.242854158083595,
+ "normal_err_cov_blob": 36.422176559766136,
+ "frac_flat": 0.5554905541084537,
+ "frac_cov_better": 0.6147904504652444,
+ "spearman_planarity_normalerr": -0.029358801580578124,
+ "spearman_footprint_spacing": 0.2666288932835884,
+ "centres_random_completeness": 0.019239841335086664,
+ "centres_random_accuracy": 0.01699983900353318,
+ "centres_random_chamfer": 0.01811984016930992,
+ "centres_random_coverage@0.02": 0.6837300618489583,
+ "centres_random_spacing_cv": 0.7447546462805479,
+ "centres_fps_completeness": 0.014588407219619914,
+ "centres_fps_accuracy": 0.01962901082351699,
+ "centres_fps_chamfer": 0.01710870902156845,
+ "centres_fps_coverage@0.02": 0.8081990559895833,
+ "centres_fps_spacing_cv": 0.18050208681201382,
+ "centres_fps_opaque_completeness": 0.015381478348658726,
+ "centres_fps_opaque_accuracy": 0.01443133890514499,
+ "centres_fps_opaque_chamfer": 0.014906408626901858,
+ "centres_fps_opaque_coverage@0.02": 0.7950215657552083,
+ "centres_fps_opaque_spacing_cv": 0.3098077510327568,
+ "footprint_fps_completeness": 0.013194595306564782,
+ "footprint_fps_accuracy": 0.01814087772519677,
+ "footprint_fps_chamfer": 0.015667736515880774,
+ "footprint_fps_coverage@0.02": 0.8526041666666667,
+ "footprint_fps_spacing_cv": 0.10929932602166104,
+ "reference_random_completeness": 0.008788931870010234,
+ "reference_random_accuracy": 0.006801754988344903,
+ "reference_random_chamfer": 0.007795343429177567,
+ "reference_random_coverage@0.02": 0.9404337565104167,
+ "reference_random_spacing_cv": 0.5261478119751674,
+ "boundary": {
+  "boundary_fraction": 0.06616023525310347,
+  "n_used": 10393.592356687897,
+  "auc_colour": 0.565215793317405,
+  "auc_cov_normal": 0.6211216168931255,
+  "auc_small": 0.5175002218126197,
+  "auc_low_opac": 0.472691036637877,
+  "auc_pca_normal": 0.6036490153646565,
+  "auc_curvature": 0.5763005803660389,
+  "auc_pos_combined": 0.5972739193477857,
+  "auc_gs_combined": 0.6259052474576092,
+  "colour_eta2": 0.09725855747439384
+ },
+ "free_space": {
+  "full (position+covariance+opacity) | dedilated": {
+   "iou": 0.7486332058880769,
+   "precision": 0.822154421166024,
+   "recall": 0.8949725748333166
+  },
+  "full, expected-depth test | dedilated": {
+   "iou": 0.7466610620016322,
+   "precision": 0.7945589156589515,
+   "recall": 0.9274526506629878
+  },
+  "full, upper hemisphere only | dedilated": {
+   "iou": 0.7373363352037217,
+   "precision": 0.7972371363990738,
+   "recall": 0.9076644536285349
+  },
+  "full, views from all directions | dedilated": {
+   "iou": 0.7315383430184073,
+   "precision": 0.8311049673971934,
+   "recall": 0.8650161816063308
+  },
+  "no covariance (balls r=4x spacing) | dedilated": {
+   "iou": 0.236347298026185,
+   "precision": 0.8978849051437141,
+   "recall": 0.27854888467918726
+  },
+  "no opacity (all opaque) | dedilated": {
+   "iou": 0.6798504275087354,
+   "precision": 0.6998146285095158,
+   "recall": 0.9642220104905991
+  },
+  "positions only (balls r=2x spacing) | dedilated": {
+   "iou": 0.3366098395223771,
+   "precision": 0.8847354910342211,
+   "recall": 0.3693619345925845
+  },
+  "positions only (balls r=4x spacing) | dedilated": {
+   "iou": 0.38727543141244064,
+   "precision": 0.8600998833615663,
+   "recall": 0.45127947786928535
+  },
+  "positions only (balls r=8x spacing) | dedilated": {
+   "iou": 0.3960004812385825,
+   "precision": 0.8222509174648475,
+   "recall": 0.5060683103084596
+  },
+  "full (position+covariance+opacity) | raw_": {
+   "iou": 0.7327403976963187,
+   "precision": 0.9029507917989825,
+   "recall": 0.8003798897352368
+  },
+  "full, expected-depth test | raw_": {
+   "iou": 0.7651943155105716,
+   "precision": 0.8919221778440527,
+   "recall": 0.8479303781395446
+  },
+  "full, upper hemisphere only | raw_": {
+   "iou": 0.7317384949913496,
+   "precision": 0.8812776434325706,
+   "recall": 0.8172908961584598
+  },
+  "full, views from all directions | raw_": {
+   "iou": 0.7134686271321743,
+   "precision": 0.9117016968301689,
+   "recall": 0.7716846732439765
+  },
+  "no covariance (balls r=4x spacing) | raw_": {
+   "iou": 0.2254177963254371,
+   "precision": 0.9476626344707602,
+   "recall": 0.25455454322317767
+  },
+  "no opacity (all opaque) | raw_": {
+   "iou": 0.7623801710052541,
+   "precision": 0.8183077414516495,
+   "recall": 0.9202999230208231
+  },
+  "positions only (balls r=2x spacing) | raw_": {
+   "iou": 0.3055808055437639,
+   "precision": 0.9456180888570709,
+   "recall": 0.3211447876684266
+  },
+  "positions only (balls r=4x spacing) | raw_": {
+   "iou": 0.363484097116017,
+   "precision": 0.9227593455117195,
+   "recall": 0.40362403885245485
+  },
+  "positions only (balls r=8x spacing) | raw_": {
+   "iou": 0.37768914925154495,
+   "precision": 0.8846286327316406,
+   "recall": 0.4609082926141974
+  }
+ }
+}
