@@ -1,0 +1,12 @@
+{
+ "input_s": 0.4754834793666684,
+ "forward_s": 0.008143472325002676,
+ "peak_mem_forward_gb": 1.668021248,
+ "occupancy_s": 0.0,
+ "surface_s": 0.0,
+ "refine_s": 0.0,
+ "peak_mem_refine_gb": 0.0,
+ "total_s": 0.4836269516916711,
+ "peak_mem_gb": 1.668021248,
+ "wall_s": 82.03176522254944
+}
