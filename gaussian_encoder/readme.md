@@ -51,6 +51,13 @@ Once basic training has been completed, more attributes can be incorporated into
 
 ## Colab notebook used for all development
 
+Assuming you have cloned the repository and installed the checkpoint. 
+At the start of the notebook you must run the setup script found at 
+
+```text
+/scripts/setup_colab.py
+```
+
 Most of the development was conducted using T4 GPUs.
 
 [Access Notebook here](https://colab.research.google.com/drive/1KHPLEx2yju6I1-mVsIbqQCm92P4dvO6E?usp=sharing)
