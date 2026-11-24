@@ -1,0 +1,62 @@
+{
+ "name": "abl_no_surface",
+ "ckpt": "superflex",
+ "normalize": false,
+ "input": {
+  "kind": "centres",
+  "centre_mode": "fps",
+  "opacity_min": 0.0,
+  "alpha_th": 0.3,
+  "n_raw": 65536,
+  "weight": "area"
+ },
+ "refine": {
+  "iters": 1000,
+  "batch_size": 32,
+  "tapering": true,
+  "bending": true,
+  "reorient": false,
+  "pruning": true,
+  "w_iou": 1.0,
+  "w_sdf": 0.0,
+  "w_bbox": 1.0,
+  "w_overlap": 1.0,
+  "w_normal": 0.0,
+  "w_app": 0.0,
+  "w_free": 0.0,
+  "w_cd": 0.0,
+  "cd_samples": 200,
+  "cd_resample": 25,
+  "inside_slope": 0.01,
+  "recenter": false,
+  "surf_truncation": 0.05,
+  "fd_step": 0.01,
+  "app_tau": 0.02,
+  "lr_scale": 1.0
+ },
+ "occ": {
+  "kind": "carve",
+  "method": "transmittance",
+  "n_views": 96,
+  "elev": [
+   -15.0,
+   90.0
+  ],
+  "res": 256,
+  "margin": 0.012,
+  "tau": 0.5,
+  "n_slices": 256,
+  "margin_px": 3.0,
+  "min_free_views": 2,
+  "padding": 0.1,
+  "point_radius_factor": 4.0
+ },
+ "surf": "input",
+ "surf_weight": "uniform",
+ "normal_conf": "planarity",
+ "attrs": {
+  "covariance": true,
+  "opacity": true
+ },
+ "seed": 0
+}
