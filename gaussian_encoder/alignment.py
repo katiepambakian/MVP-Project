@@ -1,6 +1,3 @@
-
-alignment.py
-100%
 import numpy as np
 from itertools import permutations, product
 import trimesh
