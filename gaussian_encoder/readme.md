@@ -10,6 +10,11 @@ To do this the original network was expanded to include additional channels for 
 Instead of fully retraining the network, the checkpoint was used as a basis for the model and the new weights were filled as zero. This means that the model would still work as originally intended without finetuning. 
 The model is then fine-tuned to find suitable weights for the new attributes. To conduct this the original loss function was used which compares the 
 
+```code
+down 1D1yYCskaNQwnx-ISDVOtrMg2FCudZelL -O gaussian_aware_encoder_superflex
+```
+
+
 ## File structure
 
 ```text
@@ -22,6 +27,14 @@ gaussian_encoder/
 └── tests/
 ```
 
+## Files for the version that uses knowledge distillation
+Description of helper files in gaussian_encoder:
+* data.py - contains the load_gaussians function which loads in the gaussian centre + attributes
+* alginment.py - contains align_mesh_to_gaussian which aligns the orientation of a mesh and the gaussian
+* train_distillation.py - the training loop for the knowledge distillation guassian aware encoder
+
+
+## Files for the version that expented the superflex encoder
 ### superflex.py
 - Contains the new encoder (based on the original StackedPVConv point encoder)
 - The main change is that the first layer of the convolutional network has been extended to accept an additional inputs in addition to the XYZ coordinates
@@ -35,7 +48,6 @@ gaussian_encoder/
 - extracts the desired gaussian attributes
 
 ### train.py
-- **Unfinished**
 - implements a single training loop based on distance between gaussian centres and predicted primitive translation
 - current implementation is incorrect and needs to be changed to use the original loss
 
@@ -43,11 +55,7 @@ gaussian_encoder/
 - contains file of tests used throughout development
 - tests cover all large implementation details
 - will be expanded to include tests of the finished implementation and additional files created
-
-## Next Steps
-Waiting to get approval on the ShapeNet to get the meshes. 
-Once access has been obtained to the meshes, training can be completed (the loss depends on the mesh).
-Once basic training has been completed, more attributes can be incorporated into the encoder.
+- 
 
 ## Colab notebook used for all development
 
