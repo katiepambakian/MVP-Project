@@ -10,8 +10,10 @@ To do this the original network was expanded to include additional channels for 
 Instead of fully retraining the network, the checkpoint was used as a basis for the model and the new weights were filled as zero. This means that the model would still work as originally intended without finetuning. 
 The model is then fine-tuned to find suitable weights for the new attributes. To conduct this the original loss function was used which compares the 
 
+
+Download the knowledge distillation checkpoint here:
 ```code
-down 1D1yYCskaNQwnx-ISDVOtrMg2FCudZelL -O gaussian_aware_encoder_superflex
+gdown 1D1yYCskaNQwnx-ISDVOtrMg2FCudZelL -O gaussian_aware_encoder_superflex
 ```
 
 
