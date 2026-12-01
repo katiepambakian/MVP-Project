@@ -1,0 +1,5 @@
+version,objects,IoU (higher better),Chamfer x100 (lower better),F-score (higher better),primitives,seconds per object
+Baseline (centres),300,0.597,1.71,0.373,5.04,0.63
+Point-cloud refinement,300,0.355,3.385,0.242,5.04,2.25
+Ours,300,0.699,1.504,0.462,5.03,2.17
+Upper bound (true occupancy),300,0.834,1.319,0.545,5.03,1.92

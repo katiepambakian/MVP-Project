@@ -1,0 +1,5 @@
+version,objects,IoU (higher better),Chamfer x100 (lower better),F-score (higher better),primitives
+"Centres, no refinement",48,0.587,1.54,0.418,5.27
+"Footprint (full Gaussians), no refinement",48,0.582,1.508,0.436,5.31
+"Clean points from true shape, no refinement",48,0.687,1.279,0.471,4.98
+Ours: centres + Gaussian-aware refinement,48,0.685,1.335,0.505,5.27
