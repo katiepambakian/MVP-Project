@@ -1,0 +1,13 @@
+config: {'name': 'full_log_s1', 'ckpt': 'superflex', 'attrs': 'cov12', 'tokens': 'all', 'token_global': False, 'token_query': True, 'token_drop': 0.5, 'head': True, 'head_carve': True, 'head_grid': True, 'head_local': True, 'head_sdf': True, 'head_hidden': 256, 'head_dropout': 0.0, 'head_ctx': 0, 'ctx_dropout': 0.0, 'epochs': 10, 'batch_size': 16, 'lr_pretrained': 0.0001, 'lr_new': 0.001, 'weight_decay': 0.0, 'warmup': 0.05, 'augment': True, 'train_decoder': True, 'w_sf': 1.0, 'sf_loss': {}, 'w_occ': 1.0, 'w_distill': 0.0, 'distill_exist': 0.1, 'w_feat': 0.0, 'n_sf_query': 20000, 'n_head_query': 16384, 'seed': 1}
+3189 training objects, 48 validation objects, 300 test objects (loaded in 9s)
+[full_log_s1] epoch   1/10 sf 0.2124 iou 0.5381 prims 4.6313 occ 0.0527 train_loss 0.2651 test_sf 0.1861 test_occ 0.0289 test_loss 0.2149 (27s)
+[full_log_s1] epoch   2/10 sf 0.2128 iou 0.5350 prims 4.3573 occ 0.0313 train_loss 0.2441 test_sf 0.1775 test_occ 0.0272 test_loss 0.2047 (54s)
+[full_log_s1] epoch   3/10 sf 0.2126 iou 0.5356 prims 4.2702 occ 0.0291 train_loss 0.2416 test_sf 0.1783 test_occ 0.0255 test_loss 0.2038 (80s)
+[full_log_s1] epoch   4/10 sf 0.2089 iou 0.5440 prims 4.3125 occ 0.0276 train_loss 0.2366 test_sf 0.1808 test_occ 0.0249 test_loss 0.2057 (107s)
+[full_log_s1] epoch   5/10 sf 0.2049 iou 0.5507 prims 4.3292 occ 0.0258 train_loss 0.2307 test_sf 0.1728 test_occ 0.0229 test_loss 0.1958 val_ff_iou 0.5933 val_head_iou 0.7575 val_bce 0.0248 (134s)
+[full_log_s1] epoch   6/10 sf 0.2020 iou 0.5568 prims 4.3186 occ 0.0250 train_loss 0.2269 test_sf 0.1708 test_occ 0.0228 test_loss 0.1936 (161s)
+[full_log_s1] epoch   7/10 sf 0.1977 iou 0.5649 prims 4.2611 occ 0.0246 train_loss 0.2223 test_sf 0.1668 test_occ 0.0225 test_loss 0.1893 (187s)
+[full_log_s1] epoch   8/10 sf 0.1962 iou 0.5699 prims 4.3037 occ 0.0239 train_loss 0.2201 test_sf 0.1643 test_occ 0.0220 test_loss 0.1862 (213s)
+[full_log_s1] epoch   9/10 sf 0.1948 iou 0.5752 prims 4.2569 occ 0.0236 train_loss 0.2183 test_sf 0.1633 test_occ 0.0218 test_loss 0.1852 (240s)
+[full_log_s1] epoch  10/10 sf 0.1935 iou 0.5746 prims 4.2485 occ 0.0234 train_loss 0.2168 test_sf 0.1629 test_occ 0.0218 test_loss 0.1846 val_ff_iou 0.6208 val_head_iou 0.7740 val_bce 0.0228 (267s)
+[full_log_s1] ff {'iou': 0.6207869582188627, 'cd_l1': 0.015681179369218163, 'fscore': 0.41876759875713304, 'num_primitives': 4.125} | occupancy IoU: carve 0.729 head 0.774
