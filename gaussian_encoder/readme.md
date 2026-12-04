@@ -26,6 +26,10 @@ gaussian_encoder/
 ├── data.py
 ├── train.py
 ├── superflex.py
+├── alignment.py
+├── prep_samples.py
+├── split_data.py
+├── utils.py
 └── tests/
 ```
 
@@ -34,6 +38,12 @@ Description of helper files in gaussian_encoder:
 * data.py - contains the load_gaussians function which loads in the gaussian centre + attributes
 * alginment.py - contains align_mesh_to_gaussian which aligns the orientation of a mesh and the gaussian
 * train_distillation.py - the training loop for the knowledge distillation guassian aware encoder
+* alignment.py - takes the mesh and splat and aligns them
+* utils.py - contains the prepare_data function for data processing before training
+* prep_samples.py - extracts the mesh ad splat and puts them in the right directories 
+
+## Files used for training/testing
+* split_data.py - creating the training/test split from the available meshes
 
 
 ## Files for the version that expented the superflex encoder
@@ -70,4 +80,6 @@ At the start of the notebook you must run the setup script found at
 
 Most of the development was conducted using T4 GPUs.
 
-[Access Notebook here](https://colab.research.google.com/drive/1KHPLEx2yju6I1-mVsIbqQCm92P4dvO6E?usp=sharing)
+[Access Notebook for Encoder Development here](https://colab.research.google.com/drive/1KHPLEx2yju6I1-mVsIbqQCm92P4dvO6E?usp=sharing)
+
+[Access Notebook for More compact information on training and running the encoder](https://colab.research.google.com/drive/1GncbfoF3TQdeI88EnQJMNuLq1d71lq3q)
