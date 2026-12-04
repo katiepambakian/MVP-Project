@@ -98,7 +98,8 @@ All methods are scored the same way, against the true ModelNet mesh:
 | **4.2** | Add features from a pretrained Gaussian network (Gaussian-MAE) | Done: **no gain** over the fine-tuned control (IoU 0.515 vs 0.517, p = 0.91) |
 | **4.3** | **Gaussian-aware loss / refinement** | **Selected** |
 
-Code, data links and results so far for 4.3 (and the task 7 extensions) are described in [README_task4_3.md](README_task4_3.md).
+* Code, data links and results so far for 4.3 (and the task 7 extensions) are described in [README_task4_3.md](README_task4_3.md).
+* Code, data and links to development notebooks for part 4.1 can be found on the gaussian_encoder branch [Link](https://github.com/katiepambakian/MVP-Project/tree/gaussian-aware-encoder/gaussian_encoder)
 
 **What we look for:** a method that beats the **fine-tuned control**, not just pretrained SuperFlex. Fine-tuning alone already raises IoU from 0.41 to 0.52.
 
